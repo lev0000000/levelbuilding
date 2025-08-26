@@ -1,0 +1,31 @@
+.progress-info {
+    min-height: calc(100vh - 80px);
+}
+
+.progress-info__wrapper {
+    display: flex;
+    flex-direction: row;
+}
+
+.progress-info__gallery-list {
+    list-style: none;
+    padding: 40px 40px 40px 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: 160px 190px 160px 160px;
+    grid-template-rows: 220px 200px 160px;
+    gap: 30px;
+}
+
+
+.progress-info__gallery-item {
+    display: grid;
+}
+
+.progress-info__gallery-item--size-xl {
+    grid-column: span 2;
+}
+
+.progress-info__gallery-item--size-xl-right {
+    grid-column: 3/5;
+}

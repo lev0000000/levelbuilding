@@ -1,0 +1,71 @@
+.aside-info {
+    display: flex;
+    flex-direction: column;
+    padding: 40px 0 90px 100px;
+    align-items: center;
+    gap: 20px;
+    border-left: 1px solid rgba(5, 57, 71, 1)
+}
+
+.aside-info__btn-home {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.aside-info__home-text {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 16px;
+}
+
+.aside-info__heading {
+    font-family: "Fira Sans Extra Condensed", "Arial", sans-serif;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 44px;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+}
+
+.aside-info__list {
+    width: 340px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 0;
+    margin: 0 0 59px;
+}
+
+.aside-info__item {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.aside-info__selector {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    gap: 40px;
+}
+
+.aside-info__btn {
+    display: flex;
+    gap: 10px;
+    text-align: right;
+    align-items: center;
+    width: 150px;
+}
+
+.aside-info__btn-text {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 16px;
+    color: #B68E6C;
+}
+
+.aside-info__btn--reverse {
+    flex-direction: row-reverse;
+    text-align: left;
+}
