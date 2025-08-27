@@ -1,7 +1,7 @@
 .aside-info {
     display: flex;
     flex-direction: column;
-    padding: 40px 0 90px 100px;
+    padding: 40px 0 40px 100px;
     align-items: center;
     gap: 20px;
     border-left: 1px solid rgba(5, 57, 71, 1)
@@ -33,8 +33,8 @@
     display: flex;
     flex-direction: column;
     gap: 16px;
-    padding: 0;
-    margin: 0 0 59px;
+    padding: 0 0 0 15px;
+    margin: 0 0 40px;
 }
 
 .aside-info__item {
@@ -48,9 +48,10 @@
     list-style: none;
     padding: 0;
     gap: 40px;
+    margin: auto auto 0;
 }
 
-.aside-info__btn {
+.aside-info__btn-change {
     display: flex;
     gap: 10px;
     text-align: right;
@@ -63,9 +64,10 @@
     font-size: 14px;
     line-height: 16px;
     color: #B68E6C;
+    max-width: 100px;
 }
 
-.aside-info__btn--reverse {
+.aside-info__btn-change--reverse {
     flex-direction: row-reverse;
     text-align: left;
 }
